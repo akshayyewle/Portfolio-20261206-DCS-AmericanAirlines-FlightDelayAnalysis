@@ -1,0 +1,25 @@
+airport_code,airport_name,city,timezone,is_hub
+DFW,Dallas Fort Worth International,Dallas,America/Chicago,yes
+CLT,Charlotte Douglas International,Charlotte,America/New_York,yes
+ORD,Chicago OHare International,Chicago,America/Chicago,yes
+MIA,Miami International,Miami,America/New_York,yes
+PHX,Phoenix Sky Harbor International,Phoenix,America/Phoenix,yes
+PHL,Philadelphia International,Philadelphia,America/New_York,yes
+DCA,Ronald Reagan Washington National,Washington,America/New_York,yes
+LAX,Los Angeles International,Los Angeles,America/Los_Angeles,yes
+AUS,Austin Bergstrom International,Austin,America/Chicago,no
+BNA,Nashville International,Nashville,America/Chicago,no
+MSY,Louis Armstrong New Orleans International,New Orleans,America/Chicago,no
+RDU,Raleigh Durham International,Raleigh,America/New_York,no
+SAT,San Antonio International,San Antonio,America/Chicago,no
+TUS,Tucson International,Tucson,America/Phoenix,no
+OKC,Will Rogers World,Oklahoma City,America/Chicago,no
+ABQ,Albuquerque International Sunport,Albuquerque,America/Denver,no
+SJC,San Jose Mineta International,San Jose,America/Los_Angeles,no
+PIT,Pittsburgh International,Pittsburgh,America/New_York,no
+CMH,John Glenn Columbus International,Columbus,America/New_York,no
+IND,Indianapolis International,Indianapolis,America/Indiana/Indianapolis,no
+MCI,Kansas City International,Kansas City,America/Chicago,no
+JAX,Jacksonville International,Jacksonville,America/New_York,no
+TPA,Tampa International,Tampa,America/New_York,no
+MEM,Memphis International,Memphis,America/Chicago,no
